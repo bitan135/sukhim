@@ -1,0 +1,64 @@
+.footer {
+    background-color: var(--secondary);
+    color: #ccc;
+    padding: 3rem 0 1rem;
+    margin-top: 4rem;
+    border-top: 1px solid #333;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.column h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.column p {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.column a {
+    transition: color 0.3s;
+}
+
+.column a:hover {
+    color: var(--primary);
+}
+
+.mapLink {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
+
+.mapLink:hover {
+    background-color: #c92a37;
+    color: white;
+}
+
+.bottom {
+    text-align: center;
+    padding-top: 2rem;
+    margin-top: 2rem;
+    border-top: 1px solid #333;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        text-align: center;
+    }
+}

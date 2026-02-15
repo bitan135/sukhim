@@ -1,0 +1,50 @@
+[
+  {
+    "category": "Momos",
+    "items": [
+      { "name": "Veg Momo", "price": 70, "isVeg": true },
+      { "name": "Chicken Momo", "price": 90, "isVeg": false },
+      { "name": "Chicken Fried Momo", "price": 100, "isVeg": false }
+    ]
+  },
+  {
+    "category": "Chowmein",
+    "items": [
+      { "name": "Chicken Chowmein", "price": 100, "isVeg": false },
+      { "name": "Mix Chowmein", "price": 140, "isVeg": false }
+    ]
+  },
+  {
+    "category": "Fried Rice",
+    "items": [
+      { "name": "Mix Fried Rice", "price": 150, "isVeg": false }
+    ]
+  },
+  {
+    "category": "Thukpa",
+    "items": [
+      { "name": "Veg Thukpa", "price": 90, "isVeg": true },
+      { "name": "Chicken Thukpa", "price": 110, "isVeg": false }
+    ]
+  },
+  {
+    "category": "Soup",
+    "items": [
+      { "name": "Veg Soup", "price": 80, "isVeg": true }
+    ]
+  },
+  {
+    "category": "Starters",
+    "items": [
+      { "name": "Chicken Lollipop", "price": 160, "isVeg": false }
+    ]
+  },
+  {
+    "category": "Laphing",
+    "items": []
+  },
+  {
+    "category": "Wonton",
+    "items": []
+  }
+]
